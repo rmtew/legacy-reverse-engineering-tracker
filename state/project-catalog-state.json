@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T06:29:47Z",
+  "updated_at": "2026-12-17T06:43:30Z",
   "projects": {
     "arcbbs-source-archive": {
       "id": "arcbbs-source-archive",
@@ -82650,8 +82650,11 @@
       ],
       "notes": "Identity: Work-in-progress native C64 adaptation of Kevin Edwards’s released BBC Galaforce source. A substantial C64 implementation replaces hardware setup, bitmap rendering, keyboard input and sound while retaining real alien types, waves and flight-pattern data from the original. Classification: C64 INIT is large actual game logic with bitmap color handling, collision, score/lives and demo cycle. README remains upstream BBC-focused and latest commit says work in progress, so do not imply a finished released port. Original files retain Kevin Edwards copyright notice; no explicit repository-wide licence grant found. Source CPU: Architecture identifies the predecessor being ported, not the modern compiler or browser host. Target CPU: Native output/runtime architecture; desktop build host is not a target. Build: c64-build.sh invokes cl65 -t c64 with galaforce1-c64.cfg and Master-c64.mak.asm to generate a PRG. Original BBC build remains alongside it. No build or candidate execution performed; build/runnable/playable/byte-exact flags remain unknown. No candidate software was compiled or executed; build/run/play/byte-identity flags remain unknown. Runtime profiles: Native C64 VIC-II multicolor bitmap and CIA keyboard; still WIP. AI: Latest pinned full commit message and README reviewed; no explicit AI contribution evidence found. AI status unknown. Relationships: Derived from tracked original BBC source https://github.com/kevedwards/galaforce1bbc ; new native C64 target is a distinct substantive port, not a mirror. Evidence: https://github.com/radrestoration/Galaforce1C64/blob/f5db6cd19e39609ab331b21ee190ad3dfbce2e6b/src-c64/INIT.asm https://github.com/radrestoration/Galaforce1C64/blob/f5db6cd19e39609ab331b21ee190ad3dfbce2e6b/src-c64/STARS.asm https://github.com/radrestoration/Galaforce1C64/blob/f5db6cd19e39609ab331b21ee190ad3dfbce2e6b/Master-c64.mak.asm https://github.com/radrestoration/Galaforce1C64/blob/f5db6cd19e39609ab331b21ee190ad3dfbce2e6b/c64-build.sh https://github.com/radrestoration/Galaforce1C64/blob/f5db6cd19e39609ab331b21ee190ad3dfbce2e6b/README.md https://github.com/radrestoration/Galaforce1C64/commit/f5db6cd19e39609ab331b21ee190ad3dfbce2e6b https://github.com/radrestoration/Galaforce1C64/tree/f5db6cd19e39609ab331b21ee190ad3dfbce2e6b",
       "ai": {
-        "usage": null,
-        "tools": []
+        "usage": true,
+        "tools": [
+          "Claude",
+          "GitHub Copilot"
+        ]
       }
     },
     "galaga-cpc-native-clone": {
@@ -160608,8 +160611,10 @@
       ],
       "notes": "Identity: PalmOS API/system reimplementation for modern hosts, running legacy PalmOS applications without an original PalmOS ROM. Native C subsystem implementations coexist with embedded 68K and ARM application execution. Classification: README labels system experimental. It explicitly says no PalmOS ROM is required and m68K applications can run. Event.c is actual native event subsystem implementation; libpumpkin/Makefile lists extensive native API modules and ARM/68K emulator sources. armemu.c initializes a PXA255-compatible ARM guest and calls cpuCycle, so ARM is guest scope as well as a separately documented modern host family. Do not classify this as original Palm ROM source restoration or pure hardware emulator. README declares GPL v3 and points to component license directory; third-party Palm SDK/application and emulator licenses must be retained. Not a claim that original PalmOS source or ROM is redistributed under GPL. Source CPU: Documented source/input platforms: Palm OS. Processor scope: m68k, ARM. Target CPU: Documented output/support targets: Linux, Windows, Haiku, Web. Processor scope: x86, x86-64, ARM, AArch64, WebAssembly. Build: README documents GCC/binutils/make/git and SDL2, src make producing pumpkin executable, libraries and PRCs; Linux/WSL2 and MSYS2/MINGW64 instructions. Current src/Makefile also explicitly selects Haiku and Emscripten modules. common.mak names x86/ARM/AArch64 machine cases and Emscripten output; these are build-config support, not tested outputs. libpumpkin/Makefile links native PalmOS manager implementations together with 68K and ARM compatibility code. No build or execution performed. No candidate software was compiled or executed in this pass; build/run/play/byte-identity flags remain unknown. Runtime profiles: README provides desktop startup/PRC installation procedure but no complete minimum CPU/RAM requirement. Its instructions focus on 64-bit Windows/Linux; additional CPU branches in common.mak do not establish minimum hardware. Native 68K/ARM cores execute guest application instructions, not native target outputs. AI: No explicit AI contribution attribution found in bounded README/build/source/latest-commit inspection; usage remains unknown. Relationships: Uses third-party Musashi, uARM and optional Unicorn components, evidenced by licenses and libpumpkin build/source. Distinct from hardware/ROM-based CloudpilotEmu. No current tracker URL match. Evidence: https://github.com/migueletto/PumpkinOS/blob/afb8e080a849595ffa14e207137cdd1a2583e511/README.md https://github.com/migueletto/PumpkinOS/blob/afb8e080a849595ffa14e207137cdd1a2583e511/src/Makefile",
       "ai": {
-        "usage": null,
-        "tools": []
+        "usage": true,
+        "tools": [
+          "Claude"
+        ]
       }
     },
     "pure-c-help-atari-st-source-reconstruction": {
