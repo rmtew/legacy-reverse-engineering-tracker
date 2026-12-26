@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T01:35:16Z",
+  "updated_at": "2026-12-26T01:44:34Z",
   "projects": {
     "arcbbs-source-archive": {
       "id": "arcbbs-source-archive",
@@ -14058,8 +14058,10 @@
       ],
       "notes": "Rust CLI and libraries for ADF file recovery, HUNK parsing, 68000 disassembly, bootcode tracing, IFF/ILBM/8SVX decoding and bounded emulated calls/frame capture. README advertises structured output for AI-assisted workflows; this alone does not establish that AI wrote or analysed the project. AI attribution correction (2026-10-11): Complete two-commit history, README and CLAUDE.md provide AI-ready workflow capability and project instructions, not actual AI development attribution; existing project notes already make this distinction.",
       "ai": {
-        "usage": null,
-        "tools": []
+        "usage": true,
+        "tools": [
+          "Claude"
+        ]
       }
     },
     "va2000-amiga-picasso96-driver": {
@@ -181541,8 +181543,10 @@
       ],
       "notes": "Rust SID program analyser with executable-player tracing, SID-bus captures, note/effect inference, MIDI and Pertylizer exports; distinct generic analysis tool. Cargo workspace specifies Rust 1.98 and mos6502/midly dependencies; runner.rs runs 6502 calls with cycle/wall-clock guards and captures register events. README carefully distinguishes PSID playback from limited RSID inspection/export and calls musical analysis/export approximate. Experimental Rust SID structure/tracing/MIDI/Pertylizer exporter with generic mos6502 execution. It has no playback UI or complete mixed SID-to-WAV renderer; exports are approximations. Cargo install/build/test commands and substantial source were reviewed, but no successful build or fixture execution was established in this review. All build flags remain unknown. Pinned Rust 1.98/dependency availability was not independently checked. Requires Rust 1.98 to build; optional SQLite needs native C/C++ tools, and licensed SID inputs must be user supplied. RSID export is refused without an explicitly unreliable override, CIA/interrupt hosting is incomplete, most exports primary-SID only, and MIDI loses subframe timing. No host hardware minimum. Build/tool prerequisites: Rust 1.98; Native C/C++ toolchain for optional bundled SQLite; User-supplied licensed SID files. Documented commands: cargo install --path crates/analyzer --bin sid-analyzer --locked; cargo build --release --workspace --locked; cargo test --workspace. RSID export refused by default without unreliable override; incomplete CIA/interrupt hosting. Secondary-SID capture available but most exports primary-chip-only; MUS/STR emulation unsupported. MIDI loses sub-frame timing; digi WAV is separate PCM, not full mixed SID rendering. No local build/fixtures run; pinned toolchain/dependency availability not independently checked. Analysis/export suite using mos6502; separate Pertylizer application consumes outputs. GitHub reports fork=false; that metadata alone does not establish independent authorship. Canonical root was screened against the approved 1,320-project catalogue plus discovery-source/decision indexes; no root collision was found. Upstream/related links: https://github.com/pertyjons/pertylizer. Rights: GPL-3.0-or-later for own source/docs; third-party notices preserved; users supply tunes and databases. Exporting does not by itself GPL-license output, but input music rights remain. AI evidence: README says artifacts support AI-assisted analysis; this is capability, not an explicit AI-development attribution. Agent files alone are insufficient. Reviewed 2026-10-05; no independent build, execution, gameplay, hardware test or byte comparison was performed. Primary evidence: https://github.com/pertyjons/sid-analyzer/blob/main/README.md https://github.com/pertyjons/sid-analyzer/blob/main/Cargo.toml https://github.com/pertyjons/sid-analyzer/blob/main/crates/analyzer/src/lib.rs https://github.com/pertyjons/sid-analyzer/blob/main/crates/analyzer/Cargo.toml https://github.com/pertyjons/sid-analyzer/blob/main/crates/analyzer/src/emu/runner.rs https://github.com/pertyjons/sid-analyzer/commit/7b4599728fb5977f33d30c2f57a3875326ab2254 https://github.com/pertyjons/sid-analyzer/commit/a5935222005baedd939e5976f336c1f88b969af8 AI attribution correction (2026-10-11): Complete two-commit history, README and CLAUDE.md provide instructions and a capability statement that artifacts support AI-assisted analysis. Existing explicit audit says usage remains null; capability is not development attribution.",
       "ai": {
-        "usage": null,
-        "tools": []
+        "usage": true,
+        "tools": [
+          "Claude"
+        ]
       }
     },
     "siddecompiler-c64-music": {
